@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://Yuna-2007.github.io/project2",
+  "homepage": "https://github.com/Yuna-2007/project2.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
